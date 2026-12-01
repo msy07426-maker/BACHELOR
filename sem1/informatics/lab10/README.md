@@ -35,20 +35,7 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
-
-```mermaid
-flowchart TD
-    Start([Начало / Start]) --> InputDim[/Ввод rows и cols/]
-    InputDim --> Create["createMatrix(rows, cols)\nВыделение памяти new и ввод элементов"]
-    Create --> Print1["printMatrix()\nВывод исходной матрицы"]
-    Print1 --> DelZero["deleteRowsWithZero()\nУдаление строк с нулями через delete[]"]
-    DelZero --> Print2["printMatrix()\nВывод после удаления"]
-    Print2 --> InputIdx[/Ввод индекса insertIndex и новой строки/]
-    InputIdx --> InsRow["insertRowAt()\nВставка строки по заданному номеру"]
-    InsRow --> Print3["printMatrix()\nИтоговый вывод матрицы"]
-    Print3 --> FreeMem["freeMatrix()\nОсвобождение памяти delete[]"]
-    FreeMem --> End([Конец / End])
-```
+<img width="885" height="2432" alt="diagram (5)" src="https://github.com/user-attachments/assets/b9abaa70-0b7e-4ff5-9d0f-a79045709bc7" />
 
 </div>
 
