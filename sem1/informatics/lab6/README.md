@@ -30,10 +30,16 @@
 ---
 
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
-<div align="center">
-<img width="464" height="777" alt="diagram (15)" src="https://github.com/user-attachments/assets/24a4bce0-1324-48f7-ba0d-e833c061c2eb" />
-<img width="611" height="886" alt="diagram (16)" src="https://github.com/user-attachments/assets/06e1348f-3781-40ff-827c-aa7a3780d178" />
 
+<div align="center">
+
+### 1. Функция `main()`
+<img width="850" alt="main" src="https://github.com/user-attachments/assets/24a4bce0-1324-48f7-ba0d-e833c061c2eb" />
+
+<br><br>
+
+### 2. Функция `replaceAll()`
+<img width="850" alt="replaceAll" src="https://github.com/user-attachments/assets/06e1348f-3781-40ff-827c-aa7a3780d178" />
 
 </div>
 
