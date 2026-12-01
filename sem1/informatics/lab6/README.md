@@ -32,7 +32,7 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
- <img width="846" height="1386" alt="diagram (1)" src="https://github.com/user-attachments/assets/c0f1cd44-2d45-4211-930c-9687f86695b4" />
+<img width="502" height="1099" alt="diagram (8)" src="https://github.com/user-attachments/assets/36090044-0958-47e8-920a-5381431bb66e" />
 
 
 ```mermaid
