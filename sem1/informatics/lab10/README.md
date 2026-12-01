@@ -35,15 +35,39 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
-<img width="547" height="1447" alt="diagram (20)" src="https://github.com/user-attachments/assets/d4c9fbbd-96cd-488e-b294-972d31ba7613" />
-<img width="400" height="768" alt="diagram (21)" src="https://github.com/user-attachments/assets/a185f897-8310-40b1-a300-89c2a5398844" />
-<img width="527" height="767" alt="diagram (22)" src="https://github.com/user-attachments/assets/d6e7ad22-a636-42e1-9818-0160c5df3602" />
-<img width="345" height="612" alt="diagram (23)" src="https://github.com/user-attachments/assets/62f8abe5-83d0-4f71-9361-6e57966497b1" />
-<img width="867" height="1352" alt="diagram (24)" src="https://github.com/user-attachments/assets/2f5169bc-1349-4b5e-81e0-09f02a1f4355" />
-<img width="622" height="1367" alt="diagram (25)" src="https://github.com/user-attachments/assets/0061865c-a734-428c-a71b-84f391bca3bc" />
-<img width="409" height="780" alt="diagram (26)" src="https://github.com/user-attachments/assets/13af2190-4d57-451c-941c-1372fff7f57f" />
 
+### 1. Функция `main()`
+<img width="850" alt="main" src="https://github.com/user-attachments/assets/d4c9fbbd-96cd-488e-b294-972d31ba7613" />
 
+<br><br>
+
+### 2. Функция `createMatrix()`
+<img width="850" alt="createMatrix" src="https://github.com/user-attachments/assets/a185f897-8310-40b1-a300-89c2a5398844" />
+
+<br><br>
+
+### 3. Функция `printMatrix()`
+<img width="850" alt="printMatrix" src="https://github.com/user-attachments/assets/d6e7ad22-a636-42e1-9818-0160c5df3602" />
+
+<br><br>
+
+### 4. Функция `hasZero()`
+<img width="850" alt="hasZero" src="https://github.com/user-attachments/assets/62f8abe5-83d0-4f71-9361-6e57966497b1" />
+
+<br><br>
+
+### 5. Функция `deleteRowsWithZero()`
+<img width="850" alt="deleteRowsWithZero" src="https://github.com/user-attachments/assets/2f5169bc-1349-4b5e-81e0-09f02a1f4355" />
+
+<br><br>
+
+### 6. Функция `insertRowAt()`
+<img width="850" alt="insertRowAt" src="https://github.com/user-attachments/assets/0061865c-a734-428c-a71b-84f391bca3bc" />
+
+<br><br>
+
+### 7. Функция `freeMatrix()`
+<img width="850" alt="freeMatrix" src="https://github.com/user-attachments/assets/13af2190-4d57-451c-941c-1372fff7f57f" />
 
 </div>
 
