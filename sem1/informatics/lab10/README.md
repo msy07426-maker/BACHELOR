@@ -35,7 +35,7 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
-<img width="885" height="2432" alt="diagram (5)" src="https://github.com/user-attachments/assets/b9abaa70-0b7e-4ff5-9d0f-a79045709bc7" />
+<img width="428" height="2371" alt="diagram (11)" src="https://github.com/user-attachments/assets/14674bfa-547a-4f4f-ad27-091609f24f4c" />
 
 </div>
 
