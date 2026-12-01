@@ -32,6 +32,8 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
+ <img width="846" height="1386" alt="diagram (1)" src="https://github.com/user-attachments/assets/c0f1cd44-2d45-4211-930c-9687f86695b4" />
+
 
 ```mermaid
 
