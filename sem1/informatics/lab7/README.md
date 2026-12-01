@@ -34,18 +34,7 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
-
-```mermaid
-flowchart TD
-    Start([Начало / Start]) --> InputInt[/Ввод целого числа intBase и степени intExp/]
-    InputInt --> CallInt["Вызов power(intBase, intExp)"]
-    CallInt --> PrintInt[/Вывод результата intResult/]
-    PrintInt --> InputComp[/Ввод realPart, imagPart и степени compExp/]
-    InputComp --> CreateComp["Создание compBase(realPart, imagPart)"]
-    CreateComp --> CallComp["Вызов power(compBase, compExp)"]
-    CallComp --> PrintComp[/Вывод результата в виде a ± bi/]
-    PrintComp --> End([Конец / End])
-```
+<img width="570" height="1691" alt="diagram (2)" src="https://github.com/user-attachments/assets/453e5158-224b-4cc8-90db-d7a646395ccb" />
 
 </div>
 
