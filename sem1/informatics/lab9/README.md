@@ -34,7 +34,13 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
-<img width="621" height="1236" alt="diagram (10)" src="https://github.com/user-attachments/assets/1e94a3e5-51bc-42b6-94d3-b3b5f96e2eb8" />
+<img width="388" height="856" alt="diagram (12)" src="https://github.com/user-attachments/assets/fd29a667-2c2e-45e4-99c7-2429dfee2164" />
+<img width="351" height="515" alt="diagram (13)" src="https://github.com/user-attachments/assets/d9cbac69-1d2d-4bfd-9999-536c1df29cf4" />
+<img width="529" height="1111" alt="diagram (14)" src="https://github.com/user-attachments/assets/0c542d7b-4847-4959-9b63-c8c75c534cc0" />
+<img width="580" height="1270" alt="diagram (17)" src="https://github.com/user-attachments/assets/0728c747-a01c-4063-b775-9fc21d100336" />
+<img width="625" height="1287" alt="diagram (18)" src="https://github.com/user-attachments/assets/0f7dfd3e-b699-4798-aa7f-31cba21fb535" /> 
+<img width="626" height="1303" alt="diagram (19)" src="https://github.com/user-attachments/assets/f67810f6-02c2-4b2a-bb09-9fee6cf05c48" />
+
 
 
 </div>
