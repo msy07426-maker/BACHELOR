@@ -34,16 +34,8 @@
 
 <div align="center">
 
-```mermaid
-flowchart TD
-    Start([Начало / Start]) --> Create["createFile()\nФормирование двоичного файла"]
-    Create --> Print1["printFile()\nПечать содержимого файла"]
-    Print1 --> Del["deleteTrain()\nПоиск через findTrain() и удаление"]
-    Del --> Print2["printFile()\nПечать после удаления"]
-    Print2 --> Add["addTrain()\nПоиск через findTrain() и добавление"]
-    Add --> Print3["printFile()\nИтоговая печать файла"]
-    Print3 --> End([Конец / End])
-```
+<img width="702" height="1618" alt="diagram (3)" src="https://github.com/user-attachments/assets/cd607a94-9247-4d05-91a1-c842c653a9d8" />
+
 
 </div>
 
