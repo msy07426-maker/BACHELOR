@@ -34,7 +34,7 @@
 
 <div align="center">
 
-<img width="971" height="2459" alt="diagram (6)" src="https://github.com/user-attachments/assets/16151f61-a551-476e-bec4-516a35ea35fc" />
+<img width="780" height="2723" alt="diagram (12)" src="https://github.com/user-attachments/assets/2ccf0c12-d799-4783-acfe-ad630376f50e" />
 
 
 </div>
