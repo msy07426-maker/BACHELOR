@@ -34,16 +34,41 @@
 
 <div align="center">
 
-<img width="257" height="842" alt="diagram (6)" src="https://github.com/user-attachments/assets/74939f8c-97f2-48b2-9d8f-822cf5bb8d39" />
-<img width="394" height="935" alt="diagram (5)" src="https://github.com/user-attachments/assets/3425524b-d82c-4ff1-b033-acbf0875bb27" />
-<img width="545" height="1405" alt="diagram (7)" src="https://github.com/user-attachments/assets/425e410a-07a9-4978-bb42-155c2668092c" />
-<img width="893" height="1454" alt="diagram (8)" src="https://github.com/user-attachments/assets/03575e9d-0226-4d5e-89c6-b020bb5541db" />
-<img width="554" height="1239" alt="diagram (9)" src="https://github.com/user-attachments/assets/6efc55ed-1100-4e6b-8ff1-3001a49196a7" />
-<img width="885" height="1767" alt="diagram (10)" src="https://github.com/user-attachments/assets/a8fa1622-fe9d-4f35-baa0-9f20fd4211e1" />
-<img width="1079" height="1899" alt="diagram (11)" src="https://github.com/user-attachments/assets/645f65c8-9b9d-45a8-b8b8-cb4c9bef167d" />
+### 1. Функция `main()`
+<img width="850" alt="main" src="https://github.com/user-attachments/assets/74939f8c-97f2-48b2-9d8f-822cf5bb8d39" />
 
+<br><br>
+
+### 2. Функция `inputTrain()`
+<img width="850" alt="inputTrain" src="https://github.com/user-attachments/assets/3425524b-d82c-4ff1-b033-acbf0875bb27" />
+
+<br><br>
+
+### 3. Функция `createFile()`
+<img width="850" alt="createFile" src="https://github.com/user-attachments/assets/425e410a-07a9-4978-bb42-155c2668092c" />
+
+<br><br>
+
+### 4. Функция `printFile()`
+<img width="850" alt="printFile" src="https://github.com/user-attachments/assets/03575e9d-0226-4d5e-89c6-b020bb5541db" />
+
+<br><br>
+
+### 5. Функция `findTrain()`
+<img width="850" alt="findTrain" src="https://github.com/user-attachments/assets/6efc55ed-1100-4e6b-8ff1-3001a49196a7" />
+
+<br><br>
+
+### 6. Функция `deleteTrain()`
+<img width="850" alt="deleteTrain" src="https://github.com/user-attachments/assets/a8fa1622-fe9d-4f35-baa0-9f20fd4211e1" />
+
+<br><br>
+
+### 7. Функция `addTrain()`
+<img width="850" alt="addTrain" src="https://github.com/user-attachments/assets/645f65c8-9b9d-45a8-b8b8-cb4c9bef167d" />
 
 </div>
+
 
 ---
 
