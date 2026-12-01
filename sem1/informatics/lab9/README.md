@@ -34,17 +34,8 @@
 ## 🗺️ Блок-схема алгоритма программы (Flowchart)
 
 <div align="center">
+<img width="730" height="1550" alt="diagram (4)" src="https://github.com/user-attachments/assets/a1b5a56d-3c4b-4486-9e01-d4ebd7c1b9d7" />
 
-```mermaid
-flowchart TD
-    Start([Начало / Start]) --> Create["createFileF1('F1.txt')\nВвод строк в файл F1"]
-    Create --> Print1["printFile('F1.txt')\nВывод содержимого F1"]
-    Print1 --> Copy["copyEvenWordLines('F1.txt', 'F2.txt')\nКопирование строк с чётным числом слов"]
-    Copy --> Print2["printFile('F2.txt')\nВывод содержимого F2"]
-    Print2 --> CountLast["countWordsInLastLine('F2.txt')\nПодсчёт слов в последней строке F2"]
-    CountLast --> PrintRes[/Вывод итогового количества слов/]
-    PrintRes --> End([Конец / End])
-```
 
 </div>
 
