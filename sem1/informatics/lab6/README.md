@@ -34,12 +34,12 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="850" alt="main" src="https://github.com/user-attachments/assets/24a4bce0-1324-48f7-ba0d-e833c061c2eb" />
+<img width="464" height="777" alt="diagram (33)" src="https://github.com/user-attachments/assets/bd2cd240-f0c2-4b4e-97bb-74609a3546e9" />
 
 <br><br>
 
 ### 2. Функция `replaceAll()`
-<img width="850" alt="replaceAll" src="https://github.com/user-attachments/assets/06e1348f-3781-40ff-827c-aa7a3780d178" />
+<img width="613" height="883" alt="diagram (34)" src="https://github.com/user-attachments/assets/077f430d-e8fd-4545-bd20-1771eac5d996" />
 
 </div>
 
