@@ -35,32 +35,32 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="850" alt="main" src="https://github.com/user-attachments/assets/9fc76713-84e0-49d0-a82c-b399bc238ffa" />
+<img width="669" height="1943" alt="diagram (58)" src="https://github.com/user-attachments/assets/6a6dbf71-7eab-4a91-94ac-0614994e993b" />
 
 <br><br>
 
 ### 2. Функция `addToEnd()`
-<img width="850" alt="addToEnd" src="https://github.com/user-attachments/assets/4fb84f78-2589-4a42-8004-325887924b4e" />
+<img width="600" height="909" alt="diagram (59)" src="https://github.com/user-attachments/assets/876ce1a4-00fc-4f52-baaa-ca05956bc15c" />
 
 <br><br>
 
 ### 3. Функция `printList()`
-<img width="850" alt="printList" src="https://github.com/user-attachments/assets/2c7f3c0b-9c97-435d-8ed9-6c0d937d4264" />
+<img width="498" height="1188" alt="diagram (60)" src="https://github.com/user-attachments/assets/73e17c35-db4d-401e-975d-5caf0ecddd6b" />
 
 <br><br>
 
 ### 4. Функция `swapFirstAndLast()`
-<img width="850" alt="swapFirstAndLast" src="https://github.com/user-attachments/assets/cfe5daf1-68fb-4646-8f87-ee345efe33f6" />
+<img width="1043" height="1073" alt="diagram (61)" src="https://github.com/user-attachments/assets/b1c7ab4c-fe64-4049-a630-b2d56bed17e3" />
 
 <br><br>
 
 ### 5. Функция `insertBeforeKey()`
-<img width="850" alt="insertBeforeKey" src="https://github.com/user-attachments/assets/18dd2b79-aecc-413c-854c-b86f65194958" />
+<img width="1421" height="1252" alt="diagram (62)" src="https://github.com/user-attachments/assets/412fa2e9-0f6b-482a-985e-747c59030e8a" />
 
 <br><br>
 
 ### 6. Функция `clearList()`
-<img width="850" alt="clearList" src="https://github.com/user-attachments/assets/a994dd29-c618-4d85-b251-fc0a36700934" />
+<img width="549" height="418" alt="diagram (63)" src="https://github.com/user-attachments/assets/33d4e9cc-3283-4bed-9969-062c9a5b0f11" />
 
 </div>
 ---
