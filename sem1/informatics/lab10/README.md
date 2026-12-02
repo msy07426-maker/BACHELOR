@@ -70,7 +70,6 @@
 <img width="850" alt="freeMatrix" src="https://github.com/user-attachments/assets/13af2190-4d57-451c-941c-1372fff7f57f" />
 
 </div>
-
 ---
 
 ## 🧩 Пошаговый разбор кода (Step-by-Step Code Explanation)
