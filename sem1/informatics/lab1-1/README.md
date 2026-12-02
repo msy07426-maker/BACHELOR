@@ -63,7 +63,6 @@
 <img width="850" alt="clearList" src="https://github.com/user-attachments/assets/a994dd29-c618-4d85-b251-fc0a36700934" />
 
 </div>
-
 ---
 
 ## 🧩 Пошаговый разбор кода (Step-by-Step Code Explanation)
