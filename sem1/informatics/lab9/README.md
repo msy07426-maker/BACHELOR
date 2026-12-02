@@ -36,32 +36,33 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="850" alt="main" src="https://github.com/user-attachments/assets/fd29a667-2c2e-45e4-99c7-2429dfee2164" />
+<img width="388" height="856" alt="diagram (44)" src="https://github.com/user-attachments/assets/c2d62a61-a8a5-4e86-87b2-d07bdef795a9" />
 
 <br><br>
 
 ### 2. Функция `countWords()`
-<img width="850" alt="countWords" src="https://github.com/user-attachments/assets/d9cbac69-1d2d-4bfd-9999-536c1df29cf4" />
+<img width="351" height="515" alt="diagram (45)" src="https://github.com/user-attachments/assets/0596c85c-8a05-4ef7-b577-9d01baf84bca" />
 
 <br><br>
 
 ### 3. Функция `createFileF1()`
-<img width="850" alt="createFileF1" src="https://github.com/user-attachments/assets/0c542d7b-4847-4959-9b63-c8c75c534cc0" />
+<img width="458" height="1108" alt="diagram (46)" src="https://github.com/user-attachments/assets/30f811f3-fb25-4950-95b3-3f0145048754" />
 
 <br><br>
 
 ### 4. Функция `printFile()`
-<img width="850" alt="printFile" src="https://github.com/user-attachments/assets/0728c747-a01c-4063-b775-9fc21d100336" />
+<img width="551" height="1265" alt="diagram (47)" src="https://github.com/user-attachments/assets/6f3a9d99-6669-43f2-b515-5953dc21937b" />
 
 <br><br>
 
 ### 5. Функция `copyEvenWordLines()`
-<img width="850" alt="copyEvenWordLines" src="https://github.com/user-attachments/assets/0f7dfd3e-b699-4798-aa7f-31cba21fb535" />
+<img width="603" height="1282" alt="diagram (48)" src="https://github.com/user-attachments/assets/a73ef2c4-1cbf-4391-8240-398bc3dd6c39" />
 
 <br><br>
 
 ### 6. Функция `countWordsInLastLine()`
-<img width="850" alt="countWordsInLastLine" src="https://github.com/user-attachments/assets/f67810f6-02c2-4b2a-bb09-9fee6cf05c48" />
+<img width="564" height="1295" alt="diagram (49)" src="https://github.com/user-attachments/assets/20c8b29e-fb12-4b6f-a8b1-fa9465e91131" />
+
 
 </div>
 
