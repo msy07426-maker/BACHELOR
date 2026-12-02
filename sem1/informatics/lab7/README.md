@@ -36,22 +36,22 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="850" alt="main" src="https://github.com/user-attachments/assets/2347e0c4-4a03-4b5b-bf0a-cc24f4d83b41" />
+<img width="392" height="1935" alt="diagram (33)" src="https://github.com/user-attachments/assets/5104593d-1075-471e-aba0-3120e81f08d1" />
 
 <br><br>
 
 ### 2. Функция `power(int, int)`
-<img width="850" alt="power_int" src="https://github.com/user-attachments/assets/fc82ee4a-b218-49f6-afce-488e87ba9c11" />
-
+<img width="551" height="911" alt="diagram (34)" src="https://github.com/user-attachments/assets/a996adf0-92d6-4d0a-88a1-04515dad52a9" />
 <br><br>
 
 ### 3. Функция `power(complex<double>, int)`
-<img width="850" alt="power_complex" src="https://github.com/user-attachments/assets/c7fb6772-7e05-4020-b523-44a17e65b22f" />
+<img width="808" height="911" alt="diagram (35)" src="https://github.com/user-attachments/assets/017928a2-f6c1-4fb3-80e5-17679af51611" />
 
 <br><br>
 
 ### 4. Функция `count()`
-<img width="850" alt="count" src="https://github.com/user-attachments/assets/c29e697d-e671-4e15-bfc0-3cdf7e8f4660" />
+<img width="384" height="903" alt="diagram (36)" src="https://github.com/user-attachments/assets/6b1659c8-329c-462b-b55c-99992343e5a3" />
+
 
 </div>
 
