@@ -37,37 +37,44 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="504" height="1541" alt="diagram (51)" src="https://github.com/user-attachments/assets/4c0eedeb-0d81-41ba-a394-dcddcd82dfd6" />
+<img width="680" height="1943" alt="diagram (53)" src="https://github.com/user-attachments/assets/adad1546-2f6d-4a58-8b53-fee1bc0f191b" />
+
 
 <br><br>
 
 ### 2. Функция `createMatrix()`
-<img width="424" height="768" alt="diagram (52)" src="https://github.com/user-attachments/assets/c8be2cf9-0ec3-4331-9894-b090feec4590" />
+<img width="429" height="768" alt="diagram (47)" src="https://github.com/user-attachments/assets/836b3e37-ff22-42dd-91f7-f5926e05bc83" />
 
 <br><br>
 
 ### 3. Функция `printMatrix()`
-<img width="519" height="764" alt="diagram (53)" src="https://github.com/user-attachments/assets/3c8f66a2-de1f-4358-9318-826f8fafae85" />
+<img width="527" height="764" alt="diagram (48)" src="https://github.com/user-attachments/assets/799f850a-cb26-4a8a-89fd-9fddfd9bc74a" />
+
 
 <br><br>
+
 
 ### 4. Функция `hasZero()`
-<img width="348" height="609" alt="diagram (54)" src="https://github.com/user-attachments/assets/5d351acc-2e13-47fd-8581-b4c21935fd9e" />
+<img width="352" height="609" alt="diagram (49)" src="https://github.com/user-attachments/assets/754ba88c-4624-4afe-bae6-3f59d7b601f5" />
 
-<br><br>
+
+<br><br> 
 
 ### 5. Функция `deleteRowsWithZero()`
-<img width="915" height="1347" alt="diagram (55)" src="https://github.com/user-attachments/assets/6cabadd3-98c9-422b-86d2-23229cd8671f" />
+<img width="926" height="1347" alt="diagram (50)" src="https://github.com/user-attachments/assets/aabb5010-f820-4360-bfe1-64168cde5282" />
+
+ر
 
 <br><br>
 
 ### 6. Функция `insertRowAt()`
-<img width="626" height="1364" alt="diagram (56)" src="https://github.com/user-attachments/assets/efba9d3c-d528-4b67-8715-d515ffe49305" />
+<img width="635" height="1364" alt="diagram (51)" src="https://github.com/user-attachments/assets/76e3162b-bfa2-468b-9be6-cd0578587626" />
+
 
 <br><br>
 
 ### 7. Функция `freeMatrix()`
-<img width="404" height="777" alt="diagram (57)" src="https://github.com/user-attachments/assets/56a6f9a3-b5e0-4839-aacb-581fffdbd00b" />
+<img width="423" height="777" alt="diagram (52)" src="https://github.com/user-attachments/assets/3c2c4819-2e45-4767-bba0-4d2dfa80de9f" />
 
 </div>
 ---
