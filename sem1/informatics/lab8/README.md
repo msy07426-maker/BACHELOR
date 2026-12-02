@@ -35,37 +35,37 @@
 <div align="center">
 
 ### 1. Функция `main()`
-<img width="850" alt="main" src="https://github.com/user-attachments/assets/74939f8c-97f2-48b2-9d8f-822cf5bb8d39" />
+<img width="394" height="935" alt="diagram (37)" src="https://github.com/user-attachments/assets/4b8e63a2-cc7b-40ef-9f7d-4271c1935cff" />
 
 <br><br>
 
 ### 2. Функция `inputTrain()`
-<img width="850" alt="inputTrain" src="https://github.com/user-attachments/assets/3425524b-d82c-4ff1-b033-acbf0875bb27" />
+<img width="292" height="842" alt="diagram (38)" src="https://github.com/user-attachments/assets/c56dfe19-8fa4-420f-a416-413aa4a7d1f0" />
 
 <br><br>
 
 ### 3. Функция `createFile()`
-<img width="850" alt="createFile" src="https://github.com/user-attachments/assets/425e410a-07a9-4978-bb42-155c2668092c" />
+<img width="464" height="1400" alt="diagram (39)" src="https://github.com/user-attachments/assets/3b24790c-b4ed-4b34-afbf-43c6aa459c42" />
 
 <br><br>
 
 ### 4. Функция `printFile()`
-<img width="850" alt="printFile" src="https://github.com/user-attachments/assets/03575e9d-0226-4d5e-89c6-b020bb5541db" />
+<img width="836" height="1447" alt="diagram (40)" src="https://github.com/user-attachments/assets/2879bd42-f455-4aa9-86d4-c16f7841583a" />
 
 <br><br>
 
 ### 5. Функция `findTrain()`
-<img width="850" alt="findTrain" src="https://github.com/user-attachments/assets/6efc55ed-1100-4e6b-8ff1-3001a49196a7" />
+<img width="533" height="1234" alt="diagram (41)" src="https://github.com/user-attachments/assets/5c313c39-00f0-41ee-8acc-9d4baa97c62a" />
 
 <br><br>
 
 ### 6. Функция `deleteTrain()`
-<img width="850" alt="deleteTrain" src="https://github.com/user-attachments/assets/a8fa1622-fe9d-4f35-baa0-9f20fd4211e1" />
+<img width="893" height="1757" alt="diagram (42)" src="https://github.com/user-attachments/assets/e324cd33-ea39-4c2f-a37a-4f35f123aea5" />
 
 <br><br>
 
 ### 7. Функция `addTrain()`
-<img width="850" alt="addTrain" src="https://github.com/user-attachments/assets/645f65c8-9b9d-45a8-b8b8-cb4c9bef167d" />
+<img width="1381" height="1889" alt="diagram (43)" src="https://github.com/user-attachments/assets/40973180-09e4-4df8-a150-129ad5d6c4d5" />
 
 </div>
 
